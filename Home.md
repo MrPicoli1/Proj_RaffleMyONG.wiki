@@ -14,3 +14,23 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ## LISTA DE ATIVIDADES
 
+#### ONGS:
+
+1. Cadastra uma rifa;
+2. Define um valor e quantidade de cada "ticket" da rifa;
+3. Define o prêmio e data limite;
+4. Registra o processo de entrega.
+
+#### Participante:
+
+1. Registra-se no sistema;
+2. Compra um, ou mais, "tickets" de _n_ rifas;
+3. Avalia o processo de entrega de prêmio.
+
+#### RaffleMyONG:
+
+1. Valida a ONG (credenciais e situação);
+2. Valida o participante (idade, CPF e dados gerais);
+3. Valida a rifa (registro, valor e prêmio);
+4. Realiza o sorteio;
+5. Acompanha o processo de entrega.
