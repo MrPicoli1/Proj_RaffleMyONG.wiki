@@ -1,25 +1,26 @@
 # Projeto RaffleMyONG - 04N - 2022
 
-## ANALISE DE CENARIO
+## ANÁLISE DE CENARIO
 
 Falta de visibilidade das ONGs tem impactado diretamente no processo de arrecadação de fundos para o funcionamento dessas, um clássico exemplo passa pela baixa adesão voluntaria na compra de rifas, resultando em um baixo grau de criação desse modelo por parte das Instituições.
 
 Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar, validar e divulgar rifas criadas por diversas ONGs.
 
-## FRONTEIRAS DO NEGOCIO
+## FRONTEIRAS DO NEGÓCIO
 
 * ONG: devidamente credenciada, cadastra uma rifa previamente registrada na Caixa Econômica Federal, disponibiliza valor por "ticket" e premio do sorteio;
-* Participante: maior de 18+, compra o "ticket", acompanha o processo de sorteio;
-* RaffleMyONG: apenas supervisiona o processo de entrega, realiza o sorteio, 
+* Participante: maiores de idade, compra o "ticket", acompanha o processo de sorteio;
+* RaffleMyONG: apenas supervisiona o processo de entrega, realiza o sorteio. 
 
 ## LISTA DE ATIVIDADES
 
 #### ONGS:
 
-1. Cadastra uma rifa;
-2. Define um valor e quantidade de cada "ticket" da rifa;
-3. Define o prêmio e data limite;
-4. Registra o processo de entrega.
+1. Cadastra-se no sistema;
+2. Cadastra uma rifa;
+3. Define um valor e quantidade de cada "ticket" da rifa;
+4. Define o prêmio e data limite;
+5. Registra o processo de entrega.
 
 #### Participante:
 
