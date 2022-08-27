@@ -38,10 +38,12 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ## Modelo de Negócio
 
-### Figura 1: Processo de Negócio de Cadastro de Rifa.
+### Figura 1: Processo de Negócio de Validação da ONG.
 
 ![teste](https://github.com/MrPicoli1/Proj_RaffleMyONG/blob/main/imagens/teste.png)
 
-### Figura 2: Processo de Negócio de Compra de Rifa.
+### Figura 2: Processo de Negócio de Cadastro de Rifa.
 
-### Figura 3: Processo de Negócio de Entrega de Prêmio.
+### Figura 3: Processo de Negócio de Compra de Rifa.
+
+### Figura 4: Processo de Negócio de Entrega de Prêmio.
