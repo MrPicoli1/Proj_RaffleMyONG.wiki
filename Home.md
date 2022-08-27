@@ -35,3 +35,9 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 3. Valida a rifa (registro, valor e prêmio);
 4. Realiza o sorteio;
 5. Acompanha o processo de entrega.
+
+## Modelo de Negócio
+
+### Figura 1:
+
+![teste](https://drive.google.com/file/d/1CCUmFnRiFmZUMMVroQ_MWsQ08YdSJby_/view?usp=sharing)
