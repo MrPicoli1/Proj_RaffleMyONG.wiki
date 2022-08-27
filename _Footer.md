@@ -1,1 +1,1 @@
-[Home](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki) - [N1]()
+[Home](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki) - [N1](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1---Entendendo-o-Cen%C3%A1rio-de-Neg%C3%B3cio)
