@@ -40,4 +40,4 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ### Figura 1:
 
-![teste](https://drive.google.com/file/d/1CCUmFnRiFmZUMMVroQ_MWsQ08YdSJby_/view?usp=sharing)
+![teste](https://drive.google.com/file/d/1CCUmFnRiFmZUMMVroQ_MWsQ08YdSJby_/view)
