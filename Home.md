@@ -38,6 +38,10 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ## Modelo de Negócio
 
-### Figura 1:
+### Figura 1: Processo de Negócio de Cadastro de Rifa.
 
 ![teste](https://github.com/MrPicoli1/Proj_RaffleMyONG/blob/0927c1d2387a33c16c6853da0c478764ab0750c4/imagens/teste.jpg)
+
+### Figura 2: Processo de Negócio de Compra de Rifa.
+
+### Figura 3: Processo de Negócio de Entrega de Prêmio.
