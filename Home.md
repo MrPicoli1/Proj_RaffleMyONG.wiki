@@ -40,4 +40,4 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ### Figura 1:
 
-![teste](https://drive.google.com/file/d/1CCUmFnRiFmZUMMVroQ_MWsQ08YdSJby_/view)
+![teste](https://github.com/MrPicoli1/Proj_RaffleMyONG/blob/0927c1d2387a33c16c6853da0c478764ab0750c4/imagens/teste.jpg)
