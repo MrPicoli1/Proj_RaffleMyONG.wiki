@@ -2,11 +2,18 @@
 
 ## O Grupo
 
-* Caio Sampaio Oliveira, TIA: 32195621.
-* Guilherme Picoli Rodrigues, TIA: 32147317.
-* Leonardo Henrique de Oliveira Matos, TIA: 32139561.
+### Caio Sampaio Oliveira.
+ * TIA: 32195621.
+ * Tenho experiência com front-end e back-end, tendo participado no desenvolvimento de um sistema escolar na framework .Net Core com C#;
+ * Realizei múltiplos desenvolvimentos de web sites.
+ * Possuo habilidade no uso das ferramentas: CorelDRAW 2018-2020; Adobe Photoshop CS5 e CC 2016-2020; VEGAS Pro 15-18.
+
+### Guilherme Picoli Rodrigues, TIA: 32147317.
+### Leonardo Henrique de Oliveira Matos, TIA: 32139561.
 
 ## Descrição
+
+O projeto RaffleMyONG busca conectar ONGs que promovem a venda de rifas, para angariarem fundos, com pessoas que buscam tanto ajudar campanhas beneficentes, quanto a possibilidade de ganhar prêmios. Nosso sistema propõem-se a realizar a ponte entre esses dois grupos de forma fácil, segura e organizada.
 
 ## O Projeto
 
