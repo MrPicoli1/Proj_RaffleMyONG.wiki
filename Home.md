@@ -5,7 +5,7 @@
 ### Caio Sampaio Oliveira.
  * TIA: 32195621.
  * Tenho experiência com front-end e back-end, tendo participado no desenvolvimento de um sistema escolar na framework .Net Core com C#;
- * Realizei múltiplos desenvolvimentos de web sites.
+ * Realizei múltiplos desenvolvimentos de web sites;
  * Possuo habilidade no uso das ferramentas: CorelDRAW 2018-2020; Adobe Photoshop CS5 e CC 2016-2020; VEGAS Pro 15-18.
 
 ### Guilherme Picoli Rodrigues, TIA: 32147317.
