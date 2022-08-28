@@ -40,10 +40,10 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ### Figura 1: Processo de Negócio de Validação da ONG.
 
-![teste](https://github.com/MrPicoli1/Proj_RaffleMyONG/blob/main/imagens/teste.png)
-
 ### Figura 2: Processo de Negócio de Cadastro de Rifa.
 
 ### Figura 3: Processo de Negócio de Compra de Rifa.
 
 ### Figura 4: Processo de Negócio de Entrega de Prêmio.
+
+![teste](https://github.com/MrPicoli1/Proj_RaffleMyONG/blob/8ccfe0837698ebb78940c3255e01e9789f4a443a/imagens/N1%20-%20Figura%204%20Processo%20de%20Neg%C3%B3cio%20de%20Entrega%20de%20Pr%C3%AAmio.png)
