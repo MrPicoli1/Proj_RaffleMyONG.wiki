@@ -8,9 +8,9 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ## FRONTEIRAS DO NEGÓCIO
 
-* ONG: devidamente credenciada, cadastra uma rifa previamente registrada na Caixa Econômica Federal, disponibiliza valor por "ticket" e premio do sorteio;
+* ONG: devidamente credenciada, cadastra uma rifa previamente registrada na Caixa Econômica Federal, disponibiliza valor por "ticket" e premio do sorteio, registra o resultado do sorteio;
 * Participante: maiores de idade, compra o "ticket", acompanha o processo de sorteio;
-* RaffleMyONG: apenas supervisiona o processo de entrega, realiza o sorteio. 
+* RaffleMyONG: apenas supervisiona o processo de entrega e notifica o vencedor do sorteio. 
 
 ## LISTA DE ATIVIDADES
 
@@ -33,8 +33,7 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 1. Valida a ONG (credenciais e situação);
 2. Valida o participante (idade, CPF e dados gerais);
 3. Valida a rifa (registro, valor e prêmio);
-4. Realiza o sorteio;
-5. Acompanha o processo de entrega.
+4. Notifica o ganhador do prêmio;
 
 ## Modelo de Negócio
 
