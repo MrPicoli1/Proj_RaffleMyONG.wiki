@@ -39,11 +39,13 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ### Figura 1: Processo de Negócio de Validação da ONG.
 
-<img width="523" alt="Captura de tela 2022-08-30 222447" src="https://user-images.githubusercontent.com/83010918/187554460-6887f329-3101-4b2d-8304-12aed3042f60.png">
+![RaffleMyONG](https://user-images.githubusercontent.com/83010918/188283263-2503b2e6-6a08-400a-9ab1-90941962f292.png)
+
 
 ### Figura 2: Processo de Negócio de Cadastro de Rifa.
 
-<img width="433" alt="Captura de tela 2022-08-30 222602" src="https://user-images.githubusercontent.com/83010918/187554506-3ae57787-cc4e-41cd-9881-2d28e8174bb7.png">
+![Copy of RaffleMyONG](https://user-images.githubusercontent.com/83010918/188283266-4c4e218b-4527-4259-a486-1209d94910e5.png)
+
 
 
 ### Figura 3: Processo de Negócio de Compra de Rifa.
