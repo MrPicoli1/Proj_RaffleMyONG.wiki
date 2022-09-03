@@ -41,16 +41,14 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ![RaffleMyONG](https://user-images.githubusercontent.com/83010918/188283263-2503b2e6-6a08-400a-9ab1-90941962f292.png)
 
-
 ### Figura 2: Processo de Negócio de Cadastro de Rifa.
 
 ![Copy of RaffleMyONG](https://user-images.githubusercontent.com/83010918/188283266-4c4e218b-4527-4259-a486-1209d94910e5.png)
 
-
-
 ### Figura 3: Processo de Negócio de Compra de Rifa.
 
 ![image](https://github.com/MrPicoli1/Proj_RaffleMyONG/blob/main/imagens/Fluxogramas_ProcessoDeCompra.png)
+
 ### Figura 4: Processo de Negócio de Entrega de Prêmio.
 
-![teste](https://github.com/MrPicoli1/Proj_RaffleMyONG/blob/8ccfe0837698ebb78940c3255e01e9789f4a443a/imagens/N1%20-%20Figura%204%20Processo%20de%20Neg%C3%B3cio%20de%20Entrega%20de%20Pr%C3%AAmio.png)
+![N1 - Figura 4 Processo de Negócio de Entrega de Prêmio V2](https://user-images.githubusercontent.com/39320152/188283345-eced87ff-231b-47d5-b6cd-71eb7d4d0098.png)
