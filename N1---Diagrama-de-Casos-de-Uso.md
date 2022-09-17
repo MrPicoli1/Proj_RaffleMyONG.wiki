@@ -19,13 +19,6 @@
 
 ![Caso 2](https://user-images.githubusercontent.com/83010918/190863131-bb408cef-afa9-4715-aa1b-65f53935db26.PNG)
 
-## Diagramas de Caso de Uso - Solicitação de registro
-
-### Lista de Processos para cada Ator
-
-* ONG: Solicitar Registro;
-* RMO: Aprovar Registro.
-
 ## Diagramas de Caso de Uso - Compra da Rifa
 
 ### Lista de Processos para cada Ator
