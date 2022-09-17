@@ -1,1 +1,1 @@
-[Home](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki) - [N1](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1---Entendendo-o-Cen%C3%A1rio-de-Neg%C3%B3cio)
+[Home](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki) - [Entendendo o Cenário de Negócio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1---Entendendo-o-Cen%C3%A1rio-de-Neg%C3%B3cio) - [Diagrama de Casos de Uso](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1---Diagrama-de-Casos-de-Uso)
