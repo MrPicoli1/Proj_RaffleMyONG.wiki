@@ -27,4 +27,4 @@
 * Participante: Vindicar prêmio; Confirmar o recebimento do prêmio;
 * ONG: Registrar a efetuação da entrega.
 
-![Caso 4](https://user-images.githubusercontent.com/39320152/190870722-79919d12-e49e-4fc5-8c9c-77fb25fdd8e5.png)
+![Caso 4](https://user-images.githubusercontent.com/39320152/190870882-47870b13-ad61-4440-a5ea-94eddda50a65.png)
