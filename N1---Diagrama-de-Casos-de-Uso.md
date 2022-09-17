@@ -24,7 +24,7 @@
 ### Lista de Processos para cada Ator
 
 * Participante: Solicitar a compra de Rifa;
-* RMO: Validar a solicitação de compra e disponibiliza número de Rifa.
+* RMO: Validar a solicitação de compra; Disponibilizar número de Rifa.
 
 ![Caso 3](https://user-images.githubusercontent.com/84693356/190876498-193f3065-7afe-4696-b916-3a6a0ad51a34.png)
 
