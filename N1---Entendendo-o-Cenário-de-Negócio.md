@@ -47,7 +47,7 @@ Nosso projeto visa proporcionar um ambiente seguro e amigável para intermediar,
 
 ### Figura 3: Processo de Negócio de Compra de Rifa.
 
-![image](https://github.com/MrPicoli1/Proj_RaffleMyONG/blob/main/imagens/Fluxogramas_ProcessoDeCompra.png)
+![Fluxogramas_Certo](https://user-images.githubusercontent.com/84693356/190876403-588e5a20-b1d2-44c5-906b-947304ecc633.png)
 
 ### Figura 4: Processo de Negócio de Entrega de Prêmio.
 
