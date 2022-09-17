@@ -24,7 +24,7 @@
 ### Lista de Processos para cada Ator
 
 * Equipe RMO: Realizar sorteio;
-* Participante: Vindicar prêmio;
+* Participante: Vindicar prêmio; Confirmar o recebimento do prêmio;
 * ONG: Registrar a efetuação da entrega.
 
-![Caso 4](https://user-images.githubusercontent.com/39320152/190864435-66d30018-e486-4306-9ab1-77dc2bf55983.png)
+![Caso 4](https://user-images.githubusercontent.com/39320152/190870491-e9d0dfc5-7e38-4049-b65a-af20361b22d2.png)
