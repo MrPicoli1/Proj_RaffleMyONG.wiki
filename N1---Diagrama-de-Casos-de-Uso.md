@@ -26,7 +26,7 @@
 * Participante: Solicitar a compra de Rifa;
 * RMO: Validar a solicitação de compra; Disponibilizar número de Rifa.
 
-![Caso 3](https://user-images.githubusercontent.com/84693356/190876498-193f3065-7afe-4696-b916-3a6a0ad51a34.png)
+![Diagrama caso de uso](https://user-images.githubusercontent.com/84693356/190876731-a954ac16-76d9-4318-ab10-7f17c9b13bf0.png)
 
 ## Diagramas de Caso de Uso - Sorteio e Entrega de Prêmio
 
