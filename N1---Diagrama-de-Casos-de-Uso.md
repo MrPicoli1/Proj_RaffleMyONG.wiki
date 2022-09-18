@@ -14,20 +14,20 @@ Solicitar Registro | Área onde a ONG solicitara o registro no sistema
 Aprovar Registro | Área onde a RMO libera acessos ao sistema RMO
 Solicitar Criação da Rifa | Área do sistema onde a ONG solicita a criação de uma rifa
 Criar a Rifa | O sistema RMO cria a rifa solicitada pela ONG
-Solicitar a Compra de Rifa |  O participante solicita a compra de um ticket da rifa
-Validar a Solicitação de Compra | O sistema valida a compra, verificando se os dados são válidos
-Disponibilizar Número de Rifa | O sistema disponibiliza o número do ticket da rifa ao participante após validação
-Realizar Sorteio | O sistema realiza o sorteio 
-Vindicar Prêmio | O participante vencedor vindica o prêmio
-Confirmar o Recebimento do Prêmio | O participante vencedor confirma o recebimento do prêmio
-Registrar a Efetuação da Entrega | A ONG registra que o prêmio foi entregue ao participante vencedor
+Solicitar a compra da Rifa |  O participante solicita a compra de um ticket da rifa
+Aprovar compra | O sistema valida a compra, verificando se os dados são válidos
+Liberar número da Rifa e repassar para participante | O sistema disponibiliza o número do ticket da rifa ao participante após validação
+Realizar sorteio | O sistema realiza o sorteio 
+Vindicar prêmio | O participante vencedor vindica o prêmio
+Confirmar o recebimento do prêmio | O participante vencedor confirma o recebimento do prêmio
+Registrar a efetuação da entrega | A ONG registra que o prêmio foi entregue ao participante vencedor
 
 ## Diagramas de Caso de Uso - Solicitação de registro
 
 ### Lista de Processos para cada Ator
 
-* ONG: Solicitar Registro;
-* RMO: Aprovar Registro.
+* ONG: Solicitar registro;
+* RMO: Aprovar registro.
 
 ![Caso 1](https://user-images.githubusercontent.com/83010918/190863116-19e59410-946c-4b83-9841-8e62b9421357.PNG)
 
@@ -35,7 +35,7 @@ Registrar a Efetuação da Entrega | A ONG registra que o prêmio foi entregue a
 
 ### Lista de Processos para cada Ator
 
-* ONG: Solicitar criação da Rifa;
+* ONG: Solicitar Criação da Rifa;
 * RMO: Criar a Rifa;
 * Loteria Federal: Aprovar criação da Rifa.
 
@@ -46,7 +46,7 @@ Registrar a Efetuação da Entrega | A ONG registra que o prêmio foi entregue a
 ### Lista de Processos para cada Ator
 
 * Participante: Solicitar a compra de Rifa;
-* RMO: Validar a solicitação de compra; Disponibilizar número de Rifa.
+* RMO: Aprovar compra; Liberar número da Rifa e repassar para participante.
 
 ![Diagrama caso de uso](https://user-images.githubusercontent.com/84693356/190876731-a954ac16-76d9-4318-ab10-7f17c9b13bf0.png)
 
