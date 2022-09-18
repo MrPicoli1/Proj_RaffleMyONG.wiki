@@ -12,15 +12,15 @@ Casos de Uso   | Descrição
 --------- | ------
 Solicitar Registro | Área onde a ONG solicitara o registro no sistema
 Aprovar Registro | Área onde a RMO libera acessos ao sistema RMO
-Solicitar criação da Rifa | Área do sistema onde a ONG solicita a criação de uma rifa
+Solicitar Criação da Rifa | Área do sistema onde a ONG solicita a criação de uma rifa
 Criar a Rifa | O sistema RMO cria a rifa solicitada pela ONG
-Solicitar a compra de Rifa |  O participante solicita a compra de um ticket da rifa
-Validar a solicitação de compra | O sistema valida a compra, verificando se os dados são válidos
-Disponibilizar número de Rifa | O sistema disponibiliza o número do ticket da rifa ao participante após validação
-Realizar sorteio | O sistema realiza o sorteio 
-Vindicar prêmio | O participante vencedor vindica o prêmio
-Confirmar o recebimento do prêmio | O participante vencedor confirma o recebimento do prêmio
-Registrar a efetuação da entrega | A ONG registra que o prêmio foi entregue ao participante vencedor
+Solicitar a Compra de Rifa |  O participante solicita a compra de um ticket da rifa
+Validar a Solicitação de Compra | O sistema valida a compra, verificando se os dados são válidos
+Disponibilizar Número de Rifa | O sistema disponibiliza o número do ticket da rifa ao participante após validação
+Realizar Sorteio | O sistema realiza o sorteio 
+Vindicar Prêmio | O participante vencedor vindica o prêmio
+Confirmar o Recebimento do Prêmio | O participante vencedor confirma o recebimento do prêmio
+Registrar a Efetuação da Entrega | A ONG registra que o prêmio foi entregue ao participante vencedor
 
 ## Diagramas de Caso de Uso - Solicitação de registro
 
