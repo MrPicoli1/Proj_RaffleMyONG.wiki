@@ -4,23 +4,23 @@
 
 Ator   | Descrição
 --------- | ------
-ONG | Acoes realisadas pela entidade PJ e que nao visa lucro
-Participante | Acoes realisadas por entidade PF que tem enteresse no sistema
-RMO | Acoes realisadas pela empresa dona do sistema
+ONG | Entidade PJ e que não visa lucro
+Participante | Entidade PF que tem interesse em adquirir tickets de rifas no sistema
+RMO | Equipe empresa dona do sistema (RaffleMyONG)
 
 Casos de Uso   | Descrição
 --------- | ------
-Solicitar Registro | Area onde a ONG solicitara o registro no sistema
-Aprovar Registro | Area onde a RMO liberere acessos ao sistema RMO
-Solicitar criação da Rifa | Area do sistema onde a ONG solicita a criacao de uma rifa
+Solicitar Registro | Área onde a ONG solicitara o registro no sistema
+Aprovar Registro | Área onde a RMO libera acessos ao sistema RMO
+Solicitar criação da Rifa | Área do sistema onde a ONG solicita a criação de uma rifa
 Criar a Rifa | O sistema RMO cria a rifa solicitada pela ONG
-Solicitar a compra de Rifa |  O participante Solicita a compra de uma rifa
-Validar a solicitação de compra | O sistema valida a compra, verificando se os dados sao validos
-Disponibilizar número de Rifa | O sistema disponibiliza o numero da rifa ao participante apos validacao
+Solicitar a compra de Rifa |  O participante solicita a compra de um ticket da rifa
+Validar a solicitação de compra | O sistema valida a compra, verificando se os dados são válidos
+Disponibilizar número de Rifa | O sistema disponibiliza o número do ticket da rifa ao participante após validação
 Realizar sorteio | O sistema realiza o sorteio 
-Vindicar prêmio | O participante vencedor vindica o premio
-Confirmar o recebimento do prêmio | o participante vencedor confirma o recebimento do premio
-Registrar a efetuação da entrega | A ONG registra que o premio foi entregue ao particopante vencedor
+Vindicar prêmio | O participante vencedor vindica o prêmio
+Confirmar o recebimento do prêmio | O participante vencedor confirma o recebimento do prêmio
+Registrar a efetuação da entrega | A ONG registra que o prêmio foi entregue ao participante vencedor
 
 ## Diagramas de Caso de Uso - Solicitação de registro
 
