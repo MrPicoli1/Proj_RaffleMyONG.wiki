@@ -1,5 +1,27 @@
 # Projeto RaffleMyONG - 04N - 2022
 
+## Dicionário de Dados
+
+Ator   | Descrição
+--------- | ------
+ONG | 
+Participante | 
+RMO | 
+
+Casos de Uso   | Descrição
+--------- | ------
+Solicitar Registro | 
+Aprovar Registro | 
+Solicitar criação da Rifa | 
+Criar a Rifa | 
+Solicitar a compra de Rifa | 
+Validar a solicitação de compra | 
+Disponibilizar número de Rifa | 
+Realizar sorteio | 
+Vindicar prêmio | 
+Confirmar o recebimento do prêmio | 
+Registrar a efetuação da entrega | 
+
 ## Diagramas de Caso de Uso - Solicitação de registro
 
 ### Lista de Processos para cada Ator
