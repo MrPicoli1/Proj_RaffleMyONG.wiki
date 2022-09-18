@@ -6,7 +6,7 @@ Ator   | Descrição
 --------- | ------
 ONG | Entidade PJ e que não visa lucro
 Participante | Entidade PF que tem interesse em adquirir tickets de rifas no sistema
-RMO | Equipe empresa dona do sistema (RaffleMyONG)
+RMO | Equipe da empresa dona do sistema (RaffleMyONG)
 
 Casos de Uso   | Descrição
 --------- | ------
