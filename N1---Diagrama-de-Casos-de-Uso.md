@@ -4,23 +4,23 @@
 
 Ator   | Descrição
 --------- | ------
-ONG | 
-Participante | 
-RMO | 
+ONG | Acoes realisadas pela entidade PJ e que nao visa lucro
+Participante | Acoes realisadas por entidade PF que tem enteresse no sistema
+RMO | Acoes realisadas pela empresa dona do sistema
 
 Casos de Uso   | Descrição
 --------- | ------
-Solicitar Registro | 
-Aprovar Registro | 
-Solicitar criação da Rifa | 
-Criar a Rifa | 
-Solicitar a compra de Rifa | 
-Validar a solicitação de compra | 
-Disponibilizar número de Rifa | 
-Realizar sorteio | 
-Vindicar prêmio | 
-Confirmar o recebimento do prêmio | 
-Registrar a efetuação da entrega | 
+Solicitar Registro | Area onde a ONG solicitara o registro no sistema
+Aprovar Registro | Area onde a RMO liberere acessos ao sistema RMO
+Solicitar criação da Rifa | Area do sistema onde a ONG solicita a criacao de uma rifa
+Criar a Rifa | O sistema RMO cria a rifa solicitada pela ONG
+Solicitar a compra de Rifa |  O participante Solicita a compra de uma rifa
+Validar a solicitação de compra | O sistema valida a compra, verificando se os dados sao validos
+Disponibilizar número de Rifa | O sistema disponibiliza o numero da rifa ao participante apos validacao
+Realizar sorteio | O sistema realiza o sorteio 
+Vindicar prêmio | O participante vencedor vindica o premio
+Confirmar o recebimento do prêmio | o participante vencedor confirma o recebimento do premio
+Registrar a efetuação da entrega | A ONG registra que o premio foi entregue ao particopante vencedor
 
 ## Diagramas de Caso de Uso - Solicitação de registro
 
