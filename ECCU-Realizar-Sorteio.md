@@ -6,7 +6,7 @@
 
 Item | Descrição
 -- | --
-Identificador | CU008.
+Identificador | CU005.
 Nome | Realizar sorteio.
 Atores Envolvidos | RMO (Equipe da RaffleMyONG).
 Descrição do CU | O sistema realiza o sorteio, selecionando um número de ticket da Rifa.
