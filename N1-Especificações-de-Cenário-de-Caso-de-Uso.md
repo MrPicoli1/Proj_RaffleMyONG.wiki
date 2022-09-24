@@ -17,3 +17,5 @@ RN2 | ONG deve apresentar certidões negativas de improbidade administrativa, in
 RN3 | Informações válidas para a criação da Rifa.
 RN4 | Não ter sofrido Penalizações em Rifas criadas anteriormente.
 RN5 | Não podem ser criadas mais de 2 Rifas simultaneamente.
+RN6 | Limite de prazo para a vindicação do Prêmio.
+RN7 | Limite de prazo para a confirmação do recebimento do Prêmio.
