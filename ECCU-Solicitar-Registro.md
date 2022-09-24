@@ -2,18 +2,18 @@
 
 *  Guilherme Picoli Rodrigues, TIA: 32147317.
 
-## CU Solicita Registro
+## CU Solicitar Registro
 
 Número | Regras de Negócio
 -- | --
 RN1 | Contas de acesso serão criadas somente após verificação dos dados fornecidos.
 RN2 | ONG deve apresentar certidões negativas de improbidade administrativa, inelegibilidade e tempo de operação maior do que 5 anos.
 
-## Caso Solicita Registro
+## Caso Solicitar Registro
 
 Identificador | CU001.
 -- | --
-Nome | Solicita Registro.
+Nome | Solicitar Registro.
 Atores Envolvidos | ONG.
 Descrição do CU | Solicitação de Criação de Conta na plataforma RMO.
 Regras de Negócio | RN1, RN2.
