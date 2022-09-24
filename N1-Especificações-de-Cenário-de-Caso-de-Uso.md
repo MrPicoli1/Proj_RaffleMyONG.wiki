@@ -4,10 +4,13 @@
 
 ### Guilherme Picoli
 
+* [ECCU Solicita Registro](* [ECCU Solicitar Compra da Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Compra-da-Rifa))
+
 ### Leonardo Matos
 
 * [ECCU Solicitar Compra da Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Compra-da-Rifa)
 * [ECCU Aprovar Compra](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Aprovar-Compra)
+
 ### Caio Sampaio
 
 * [ECCU Realizar Sorteio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Realizar-Sorteio)
