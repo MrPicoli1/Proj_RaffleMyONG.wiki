@@ -6,6 +6,8 @@
 
 ### Leonardo Matos
 
+* [ECCU Solicitar Compra da Rifa] 
+* [ECCU Aprovar Compra]
 ### Caio Sampaio
 
 * [ECCU Realizar Sorteio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Realizar-Sorteio)
