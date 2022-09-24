@@ -5,3 +5,5 @@
 [N1 - Entendendo o Cenário de Negócio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1---Entendendo-o-Cen%C3%A1rio-de-Neg%C3%B3cio)
 
 [N1 - Diagrama de Casos de Uso](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1---Diagrama-de-Casos-de-Uso)
+
+[N1 - Especificações de Cenário de Caso de Uso](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1-Especifica%C3%A7%C3%B5es-de-Cen%C3%A1rio-de-Caso-de-Uso)
