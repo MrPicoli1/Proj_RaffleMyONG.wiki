@@ -7,3 +7,10 @@
 ### Leonardo Matos
 
 ### Caio Sampaio
+
+## Regras de Negócio
+
+Número   | Descrição
+--------- | ------
+RN1 | Contas de acesso serão criadas somente após verificação dos dados fornecidos
+RN2 | ONG deve apresentar certidões negativas de improbidade administrativa, inelegibilidade e tempo de operação maior do que 5 anos
