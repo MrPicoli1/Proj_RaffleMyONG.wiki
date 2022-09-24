@@ -9,7 +9,7 @@ Identificador | CU004.
 Nome | Aprovação do Pagamento
 Atores Envolvidos | Participante; RMO.
 Descrição do CU | Solicitação de compra de Rifa.
-Regras de Negócio |  
+Regras de Negócio | _Não Possui_
 Pré-condições | Solicitação de Compra;
 Pós-condições | Liberar o número da Rifa; Repassar para o participante.
 
