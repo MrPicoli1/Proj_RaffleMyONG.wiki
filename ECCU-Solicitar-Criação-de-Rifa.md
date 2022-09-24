@@ -10,11 +10,11 @@ RN3 | Informações válidas para a criação da Rifa.
 RN4 | Não ter sofrido Penalizações em Rifas criadas anteriormente.
 RN5 | Não podem ser criadas mais de 2 Rifas simultaneamente.
 
-## CU Criação de Rifa
+## CU Solicitar Criação de Rifa
 
 Identificador | CU002.
 -- | --
-Nome | Criação de Rifa.
+Nome | Solicitar Criação de Rifa.
 Atores Envolvidos | ONG.
 Descrição do CU | Solicita a Criação de uma Rifa na Plataforma RMO.
 Regras de Negócio | RN3, RN4, RN5.
