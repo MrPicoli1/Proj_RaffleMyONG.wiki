@@ -1,4 +1,4 @@
-# Especificações de Cenário de Caso de Uso
+# Especificações de Cenário de Caso de Uso (ECCU)
 
 ## Links para cada Especificação de Cenário de Caso de Uso
 
