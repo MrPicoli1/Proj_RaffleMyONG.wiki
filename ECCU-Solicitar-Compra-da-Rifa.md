@@ -17,7 +17,7 @@ Pós-condições | Aprovação da Compra.
 
 Ações do Ator | Ações do Sistema
 -- | --
-O Participante solicita a compra da Rifa |  
-Realiza pagamento dentro da plataforma |  
-  | Recebe solicitação de compra
+1- O Participante solicita a compra da Rifa |  
+2- Realiza pagamento dentro da plataforma |  
+  | 3- Recebe solicitação de compra
 
