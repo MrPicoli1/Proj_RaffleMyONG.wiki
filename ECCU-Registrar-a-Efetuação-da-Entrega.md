@@ -6,7 +6,7 @@
 
 Item | Descrição
 -- | --
-Identificador | CU010.
+Identificador | CU07.
 Nome | Registrar a efetuação da entrega.
 Atores Envolvidos | ONG.
 Descrição do CU | O participante vencedor confirma o recebimento do prêmio.
