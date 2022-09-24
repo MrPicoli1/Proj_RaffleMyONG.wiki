@@ -13,7 +13,7 @@ Regras de Negócio |  
 Pré-condições | Rifa existente.
 Pós-condições | Aprovação da Compra.
 
-
+## Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 -- | --
