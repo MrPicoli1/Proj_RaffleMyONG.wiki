@@ -9,6 +9,7 @@
 ### Caio Sampaio
 
 * [ECCU Realizar Sorteio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Realizar-Sorteio)
+* [ECCU Vindicar Prêmio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Vindicar-Pr%C3%AAmio)
 
 ## Regras de Negócio
 
