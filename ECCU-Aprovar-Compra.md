@@ -4,6 +4,15 @@
 
 ## CU Aprovar Compra
 
+Identificador | CU004.
+-- | --
+Nome | Aprovação do Pagamento
+Atores Envolvidos | Participante; RMO.
+Descrição do CU | Solicitação de compra de Rifa.
+Regras de Negócio |  
+Pré-condições | Solicitação de Compra;
+Pós-condições | Liberar o número da Rifa; Repassar para o participante.
+
 Ações do Ator | Ações do Sistema
 -- | --
   | Realiza o procedimento de aprovação
