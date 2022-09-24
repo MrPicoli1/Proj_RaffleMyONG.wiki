@@ -13,6 +13,8 @@ Regras de Negócio |  
 Pré-condições | Solicitação de Compra;
 Pós-condições | Liberar o número da Rifa; Repassar para o participante.
 
+## Fluxo Principal
+
 Ações do Ator | Ações do Sistema
 -- | --
   | Realiza o procedimento de aprovação
@@ -21,6 +23,7 @@ Ações do Ator | Ações do Sistema
   | Repassa para participante notificação de compra aprovada e número de rifa
 Recebe número de Rifa e comprovação de compra |  
 
+## Fluxo Alternativo - Passo 2 do Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 -- | --
