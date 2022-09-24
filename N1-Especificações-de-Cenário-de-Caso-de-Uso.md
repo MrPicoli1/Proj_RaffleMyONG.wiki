@@ -12,5 +12,8 @@
 
 Número   | Descrição
 --------- | ------
-RN1 | Contas de acesso serão criadas somente após verificação dos dados fornecidos
-RN2 | ONG deve apresentar certidões negativas de improbidade administrativa, inelegibilidade e tempo de operação maior do que 5 anos
+RN1 | Contas de acesso serão criadas somente após verificação dos dados fornecidos.
+RN2 | ONG deve apresentar certidões negativas de improbidade administrativa, inelegibilidade e tempo de operação maior do que 5 anos.
+RN3 | Informações válidas para a criação da Rifa.
+RN4 | Não ter sofrido Penalizações em Rifas criadas anteriormente.
+RN5 | Não podem ser criadas mais de 2 Rifas simultaneamente.
