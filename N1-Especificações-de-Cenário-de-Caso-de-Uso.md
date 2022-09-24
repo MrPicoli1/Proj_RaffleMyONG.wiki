@@ -4,7 +4,7 @@
 
 ### Guilherme Picoli
 
-* [ECCU Solicita Registro](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Compra-da-Rifa)
+* [ECCU Solicita Registro](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicita-Registro)
 
 ### Leonardo Matos
 
