@@ -10,7 +10,7 @@ Identificador | CU008.
 Nome | Realizar sorteio.
 Atores Envolvidos | RMO (Equipe da RaffleMyONG).
 Descrição do CU | O sistema realiza o sorteio, selecionando um número de ticket da Rifa.
-Regras de Negócio | Não Possui.
+Regras de Negócio | _Não Possui._
 Pré-condições | Rifa existente.
 Pós-condições | Informação do resultado do sorteio armazenado; Notificação sobre o resultado do sorteio enviado à ONG e ao Participante vencedor.
 
