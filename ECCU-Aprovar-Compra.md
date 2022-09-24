@@ -29,5 +29,5 @@ Ações do Ator | Ações do Sistema
 -- | --
   | 1. Pagamento não aprovado ou não reconhecido
   | 2. Notifica o participante.
-Recebe notificação de compra cancelada |  
+3. Recebe notificação de compra cancelada |  
 
