@@ -12,7 +12,7 @@ RN6 | Limite de prazo para a vindicação do Prêmio.
 
 Item | Descrição
 -- | --
-Identificador | CU009.
+Identificador | CU006.
 Nome | Vindicar prêmio.
 Atores Envolvidos | Participante.
 Descrição do CU | O participante vencedor vindica o prêmio.
