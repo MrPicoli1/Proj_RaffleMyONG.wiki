@@ -10,6 +10,7 @@
 
 * [ECCU Realizar Sorteio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Realizar-Sorteio)
 * [ECCU Vindicar Prêmio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Vindicar-Pr%C3%AAmio)
+* [ECCU Registrar a Efetuação da Entrega](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Registrar-a-Efetua%C3%A7%C3%A3o-da-Entrega)
 
 ## Regras de Negócio
 
