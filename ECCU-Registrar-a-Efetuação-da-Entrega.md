@@ -2,7 +2,7 @@
 
 *  Caio Sampaio Oliveira, TIA: 32195621.
 
-## CU Vindicar Prêmio
+## CU Registrar a Efetuação da Entrega
 
 Item | Descrição
 -- | --
