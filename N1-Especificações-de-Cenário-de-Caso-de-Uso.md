@@ -5,6 +5,7 @@
 ### Guilherme Picoli
 
 * [ECCU Solicita Registro](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicita-Registro)
+* [ECCU Criação de Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Criação-de-Rifa)
 
 ### Leonardo Matos
 
