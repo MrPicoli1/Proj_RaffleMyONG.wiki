@@ -9,7 +9,7 @@ Identificador | CU003.
 Nome | Solicitar Compra da Rifa
 Atores Envolvidos | Participante; RMO.
 Descrição do CU | Solicitação de compra de Rifa.
-Regras de Negócio |  
+Regras de Negócio |  _Não Possui_
 Pré-condições | Rifa existente.
 Pós-condições | Aprovação da Compra.
 
