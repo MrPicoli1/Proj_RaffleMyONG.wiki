@@ -1,5 +1,9 @@
 # Projeto RaffleMyONG - 04N - 2022
 
+* Caio Sampaio Oliveira, TIA: 32195621.
+* Guilherme Picoli Rodrigues, TIA: 32147317.
+* Leonardo Henrique de Oliveira Matos, TIA: 32139561.
+
 ## ANÁLISE DE CENARIO
 
 Falta de visibilidade das ONGs tem impactado diretamente no processo de arrecadação de fundos para o funcionamento dessas, um clássico exemplo passa pela baixa adesão voluntaria na compra de rifas, resultando em um baixo grau de criação desse modelo por parte das Instituições.
