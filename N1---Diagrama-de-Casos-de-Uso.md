@@ -60,5 +60,4 @@ Registrar a efetuação da entrega | A ONG registra que o prêmio foi entregue a
 * Participante: Vindicar prêmio; Confirmar o recebimento do prêmio;
 * ONG: Registrar a efetuação da entrega.
 
-![Caso 4](https://user-images.githubusercontent.com/39320152/190870882-47870b13-ad61-4440-a5ea-94eddda50a65.png)
 ![Caso 4](https://user-images.githubusercontent.com/39320152/193412084-40ecbece-d2c5-4882-9d4b-14d7f6987a34.png)
