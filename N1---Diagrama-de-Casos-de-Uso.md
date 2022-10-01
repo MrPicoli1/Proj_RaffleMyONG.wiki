@@ -29,8 +29,7 @@ Registrar a efetuação da entrega | A ONG registra que o prêmio foi entregue a
 * ONG: Solicitar registro;
 * RMO: Aprovar registro.
 
-![Caso_1](https://user-images.githubusercontent.com/83010918/190929277-8975c8ad-085a-4c93-addb-e03ef8c2eb41.png)
-
+![Caso_1](https://user-images.githubusercontent.com/83010918/193412222-39072331-14a5-4f9f-9856-879a74f0115c.png)
 
 ## Diagramas de Caso de Uso - Criação de Rifa
 
@@ -40,8 +39,7 @@ Registrar a efetuação da entrega | A ONG registra que o prêmio foi entregue a
 * RMO: Criar a Rifa;
 * Loteria Federal: Aprovar criação da Rifa.
 
-![Caso_2](https://user-images.githubusercontent.com/83010918/190929282-fed154db-56ca-4492-af07-01d2bb81d2fe.png)
-
+![Caso_2](https://user-images.githubusercontent.com/83010918/193412236-36cd65d0-61a3-45ab-86e6-9fa43941c8dc.png)
 
 ## Diagramas de Caso de Uso - Compra da Rifa
 
