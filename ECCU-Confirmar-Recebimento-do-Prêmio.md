@@ -24,14 +24,18 @@ Pós-condições | Informação sobre o status do recebimento do Prêmio armazen
 
 Ações do Ator | Ações do Sistema
 -- | --
-1 - O Ator confirma o recebimento do prêmio clicando no botão de “Recebido”. |  
-  | 2 - O Sistema registra a escolha do Ator e o CSU é encerrado.
+1 - O Ator entra na área de Confirmar o Recebimento de Prêmios. |  
+  | 2 - O Sistema exibe todos os prêmios pendentes de confirmação, dentro da data limite. Listando o Prêmio, o número do ticket sorteado, o nome da Rifa, o nome da ONG dona da Rifa, a data da efetuação da entrega e a data limite de confirmação.
+3 - O Ator seleciona um recebimento de prêmio a ser confirmado. |  
+  | 4 - O Sistema exibe uma caixa com as opções “Recebido” ou “Não Recebido”.
+5 - O Ator confirma o recebimento do prêmio clicando no botão de “Recebido”. |  
+  | 6 - O Sistema registra a escolha do Ator e o CSU é encerrado.
 
-### Fluxo Alternativo 1 - Passo 1 do Fluxo Principal
+### Fluxo Alternativo 1 - Passo 5 do Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 -- | --
-2 - O Ator não confirma o recebimento do prêmio clicando no botão de “Não Recebido”. |  
-  | 2 - O Sistema registra a escolha do Ator e o CSU é encerrado.
+1 - O Ator não confirma o recebimento do prêmio clicando no botão de “Não Recebido”. |  
+  | 2 - O Sistema registra a escolha do Ator.
   | 3 - O Sistema notifica a ONG sobre o não recebimento do prêmio.
   | 4 - O Sistema notifica a ONG sobre a necessidade do envio do Prêmio e o CSU é encerrado.
