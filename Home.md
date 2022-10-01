@@ -9,7 +9,10 @@
  * Possuo habilidade no uso das ferramentas: CorelDRAW 2018-2020; Adobe Photoshop CS5 e CC 2016-2020; VEGAS Pro 15-18.
 
 ### Guilherme Picoli Rodrigues, TIA: 32147317.
-### Leonardo Henrique de Oliveira Matos, TIA: 32139561.
+### Leonardo Henrique de Oliveira Matos.
+ * TIA: 32139561.
+ * Atualmente trabalhando na parte de Redes de Computadores e Infraestrutura;
+ * Realizei alguns projetos pessoais em JavaScript.
 
 ## Descrição
 
