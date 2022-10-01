@@ -35,7 +35,7 @@ Ações do Ator | Ações do Sistema
   | 9 - O Sistema registra a opção selecionada pelo Ator.
   | 10 - O Sistema notifica a ONG sobre o método de entrega escolhido pelo Ator com o formulário de informações para a entrega e o CSU é encerrado.
 
-### Fluxo Alternativo 1 - Passo 4 do Fluxo Principal
+### Fluxo Alternativo 1 - Passo 5 do Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 -- | --
