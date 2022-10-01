@@ -26,3 +26,7 @@ O projeto RaffleMyONG busca conectar ONGs que promovem a venda de rifas, para an
 * [N1 - Especificações de Cenário de Caso de Uso](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1-Especifica%C3%A7%C3%B5es-de-Cen%C3%A1rio-de-Caso-de-Uso)
 
 * [N1 - Protótipos de Telas do Sistema](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1-Prot%C3%B3tipos-de-Telas-do-Sistema)
+
+## Nosso Logo
+
+![Logo](https://user-images.githubusercontent.com/39320152/193429533-c7d7960f-0659-4601-99fb-94ea1fc676c6.svg)
