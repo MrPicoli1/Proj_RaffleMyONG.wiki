@@ -6,7 +6,7 @@ Caso de Uso Prototipado:
 * [ECCU Solicitar Criação de Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Criação-de-Rifa)
 
 
-##Prototipação:
+## Prototipação:
 
 
 ![Group 1](https://user-images.githubusercontent.com/83010918/193424423-d05ba27a-0d85-4fd2-a117-71c7869655c5.png)
