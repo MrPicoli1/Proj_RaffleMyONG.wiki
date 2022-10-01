@@ -48,7 +48,6 @@ Registrar a efetuação da entrega | A ONG registra que o prêmio foi entregue a
 * Participante: Solicitar a compra de Rifa;
 * RMO: Aprovar compra; Liberar número da Rifa e repassar para participante.
 
-![Diagrama caso de uso](
 ![image](https://user-images.githubusercontent.com/84693356/193429681-846c1160-465a-4fe0-8bb7-6a6d60525f03.png)
 
 ## Diagramas de Caso de Uso - Sorteio e Entrega de Prêmio
