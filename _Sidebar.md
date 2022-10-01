@@ -1,3 +1,5 @@
+![RMO](https://user-images.githubusercontent.com/39320152/193424279-2848a12d-8019-415d-96dc-6985d828e132.svg)
+
 # O Projeto:
 
 ### N1
