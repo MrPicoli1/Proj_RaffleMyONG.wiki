@@ -1,4 +1,11 @@
-Leonardo 
+# Prototipação por Leonardo Henrique de Oliveira Matos.
+
+* Leonardo Henrique de Oliveira Matos, TIA: 32139561.
+
+Caso de Uso Prototipado:
+* [ECCU Compra de Rifa]()
+
+## Prototipação:
 
 ## Compra de Rifa - Tela 1
 ![Group1](https://user-images.githubusercontent.com/84693356/193430172-f49afc35-ac6d-4d47-a835-b3e1f8e6c7b8.png)
