@@ -14,5 +14,3 @@ Leonardo
 ![Group 6](https://user-images.githubusercontent.com/84693356/193430183-3eb3100e-d75b-4f01-95e7-b828a880bb71.png)
 ## Compra de Rifa - Tela 7
 ![Group 7](https://user-images.githubusercontent.com/84693356/193430185-cebcce4e-75b0-41fe-9ded-0118ef56cec6.png)
-## Compra de Rifa - Tela 8
-![Group 8](https://user-images.githubusercontent.com/84693356/193430189-9abd9b92-b8d3-4b01-821f-a3e391272697.png)
