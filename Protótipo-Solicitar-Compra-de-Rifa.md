@@ -1,4 +1,4 @@
-# Prototipação por Leonardo Henrique de Oliveira Matos.
+# Prototipação por Leonardo Matos.
 
 * Leonardo Henrique de Oliveira Matos, TIA: 32139561.
 
