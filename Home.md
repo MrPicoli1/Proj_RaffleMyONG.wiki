@@ -12,7 +12,7 @@
 ### Leonardo Henrique de Oliveira Matos.
  * TIA: 32139561.
  * Atualmente trabalhando na parte de Redes de Computadores e Infraestrutura;
- * Realizei alguns projetos pessoais em JavaScript.
+ * Realizei alguns projetos pessoais em JavaScript e Python
 
 ## Descrição
 
