@@ -4,8 +4,7 @@
 
 ### Guilherme Picoli
 
-* [Protótipos Solicitar Registro](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Registro)
-* [Protótipos Solicitar Criação de Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Criação-de-Rifa)
+* [Protótipos Solicitar Criação de Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/Prototipação-Solicita-Criação-de-Rifa)
 
 ### Leonardo Matos
 
