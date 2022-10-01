@@ -23,4 +23,5 @@ Ações do Ator | Ações do Sistema
 3 - O Ator seleciona uma entrega de prêmio a ser registrada a efetuação. |  
   | 4 - O Sistema exibe o nome da Rifa, o número do ticket sorteado e as informações do Participante sorteado; e libera o campo de “Registrar a Efetuação da Entrega” para inserção da data de entrega.
 5 - O Ator registra a efetuação da entrega do prêmio ao Participante vencedor inserindo a data da entrega. |  
-  | 6 - O notifica o Participante vencedor sobre a efetuação da entrega do prêmio e o CSU é encerrado.
+  | 6 - O Sistema registra a data da efetuação da entrega do prêmio.
+  | 7 - O Sistema notifica o Participante vencedor sobre a efetuação da entrega do prêmio e o CSU é encerrado.
