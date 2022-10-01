@@ -24,5 +24,13 @@ Ações do Ator | Ações do Sistema
   | 5- O sistema registra os dados da compra.
   | 6- O sistema notifica o participante que a compra foi realizada com sucesso. 
 
+## Fluxo Alternativo 1 - Passo 3 do Fluxo Principal
+
+Ações do Ator | Ações do Sistema
+-- | --
+  | O sistema não aprova a compra ou pagamento não foi reconhecido.
+  | O sistema notifica o participante que o pedido de compra foi cancelado.
+O ator recebe a notificação que o pedido de compra foi recusado e CU encerrado. |  
+
 
 
