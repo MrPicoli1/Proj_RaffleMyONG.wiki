@@ -25,11 +25,11 @@ Pós-condições | Dados da Rifa armazenados, Criação da Rifa e disponibiliza�
 
 Ações do Ator | Ações do Sistema
 -- | --
-Solicita a Criação da Rifa. |  
-  | Verifica se a ONG está elegível a Criação da Rifa.
-  | Disponibiliza Formulário para preenchimento.
-Preenche o Formulário com total de Tickets para a Rifa, tempo até o sorteio e Premio. |  
-  | Rifa Criada pelo Sistema.
+1. Solicita a Criação da Rifa. |  
+  | 2. Verifica se a ONG está elegível a Criação da Rifa.
+  | 3.  Disponibiliza Formulário para preenchimento.
+4. Preenche o Formulário com total de Tickets para a Rifa, tempo até o sorteio e Premio. |  
+  | 5. Rifa Criada pelo Sistema.
   | 6. Notificação a ONG que Rifa foi criada
   | 7. Sistema Registra Rifa Junto a Loteria Federal.
   | 8. Notifica a ONG sobre Registro da Rifa junto a Loteria Federal
