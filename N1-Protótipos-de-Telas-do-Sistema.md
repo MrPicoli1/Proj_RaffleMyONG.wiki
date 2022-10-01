@@ -8,8 +8,8 @@
 
 ### Leonardo Matos
 
-* [Protótipos Solicitar Compra da Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Compra-da-Rifa)
-* [Protótipos Aprovar Compra](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Aprovar-Compra)
+* [Protótipos Solicitar Compra da Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/Protótipo-Solicitar-Compra-de-Rifa)
+* [Protótipos Aprovar Compra](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/Protótipos-Aprovar-Compra)
 
 ### Caio Sampaio
 
