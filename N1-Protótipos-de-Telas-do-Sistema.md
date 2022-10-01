@@ -14,6 +14,6 @@
 ### Caio Sampaio
 
 * [Protótipos Realizar Sorteio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/Prot%C3%B3tipos-Realizar-Sorteio)
-* [Protótipos Vindicar Prêmio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Vindicar-Pr%C3%AAmio)
+* [Protótipos Vindicar Prêmio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/Prot%C3%B3tipos-Vindicar-Pr%C3%AAmio)
 * [Protótipos Registrar a Efetuação da Entrega](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Registrar-a-Efetua%C3%A7%C3%A3o-da-Entrega)
 * [Protótipos Confirmar Recebimento do Prêmio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Confirmar-Recebimento-do-Pr%C3%AAmio)
