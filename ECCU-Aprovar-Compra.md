@@ -17,17 +17,12 @@ Pós-condições | Liberar o número da Rifa; Repassar para o participante.
 
 Ações do Ator | Ações do Sistema
 -- | --
-  | 1- Realiza o procedimento de aprovação
-  | 2- Compra aprovada
-  | 3- Número de Rifa liberado
-  | 4- Repassa para participante notificação de compra aprovada e número de rifa
-5- Recebe número de Rifa e comprovação de compra |  
+  | 1- O sistema recebe o pedido de compra de ticket.
+  | 2- O sistema avalia o pedido de compra.
+  | 3- O sistema aprova o pedido de compra.
+  | 4- O sistema aprova a realização do pagamento.
+  | 5- O sistema registra os dados da compra.
+  | 6- O sistema notifica o participante que a       compra foi realizada com sucesso. 
 
-## Fluxo Alternativo - Passo 2 do Fluxo Principal
 
-Ações do Ator | Ações do Sistema
--- | --
-  | 1- Pagamento não aprovado ou não reconhecido
-  | 2- Notifica o participante.
-3- Recebe notificação de compra cancelada |  
 
