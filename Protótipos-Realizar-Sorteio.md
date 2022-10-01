@@ -7,7 +7,7 @@ Caso de Uso Prototipado:
 
 ## Prototipação:
 
-### Home Realizar Sorteios
+### Home Equipe RMO
 ![Home Realizar Sorteios](https://user-images.githubusercontent.com/39320152/193428824-1b516f1f-7194-4ffe-8801-a3f5e57f3fd8.png)
 
 ### Realizar Sorteios - Tela 1
