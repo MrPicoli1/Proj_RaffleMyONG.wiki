@@ -22,7 +22,7 @@ Ações do Ator | Ações do Sistema
   | 3- O sistema aprova o pedido de compra.
   | 4- O sistema aprova a realização do pagamento.
   | 5- O sistema registra os dados da compra.
-  | 6- O sistema notifica o participante que a       compra foi realizada com sucesso. 
+  | 6- O sistema notifica o participante que a compra foi realizada com sucesso. 
 
 
 
