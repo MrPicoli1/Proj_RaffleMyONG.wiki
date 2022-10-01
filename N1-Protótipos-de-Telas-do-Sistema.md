@@ -4,17 +4,17 @@
 
 ### Guilherme Picoli
 
-* [ECCU Solicitar Registro](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Registro)
-* [ECCU Solicitar Criação de Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Criação-de-Rifa)
+* [Protótipos Solicitar Registro](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Registro)
+* [Protótipos Solicitar Criação de Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Criação-de-Rifa)
 
 ### Leonardo Matos
 
-* [ECCU Solicitar Compra da Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Compra-da-Rifa)
-* [ECCU Aprovar Compra](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Aprovar-Compra)
+* [Protótipos Solicitar Compra da Rifa](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Compra-da-Rifa)
+* [Protótipos Aprovar Compra](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Aprovar-Compra)
 
 ### Caio Sampaio
 
-* [ECCU Realizar Sorteio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Realizar-Sorteio)
-* [ECCU Vindicar Prêmio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Vindicar-Pr%C3%AAmio)
-* [ECCU Registrar a Efetuação da Entrega](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Registrar-a-Efetua%C3%A7%C3%A3o-da-Entrega)
-* [ECCU Confirmar Recebimento do Prêmio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Confirmar-Recebimento-do-Pr%C3%AAmio)
+* [Protótipos Realizar Sorteio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Realizar-Sorteio)
+* [Protótipos Vindicar Prêmio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Vindicar-Pr%C3%AAmio)
+* [Protótipos Registrar a Efetuação da Entrega](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Registrar-a-Efetua%C3%A7%C3%A3o-da-Entrega)
+* [Protótipos Confirmar Recebimento do Prêmio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Confirmar-Recebimento-do-Pr%C3%AAmio)
