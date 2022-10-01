@@ -18,8 +18,13 @@ Pós-condições | Informação do resultado do sorteio armazenado; Notificaçã
 
 Ações do Ator | Ações do Sistema
 -- | --
-1 - O Ator realiza o sorteio da rifa, recebendo o número do ticket vencedor. |  
-2 - O Ator registra o resultado do sorteio, informando o número do ticket vencedor. |  
-  | 3 - O Sistema registra o resultado do sorteio.
-  | 4 - O Sistema notifica o participante dono do ticket vencedor da rifa sobre o resultado do sorteio.
-  | 5 - O Sistema notifica a ONG dona da rifa sobre o resultado do sorteio e o CSU é encerrado.
+1 - O Ator entra na área de sorteio de Rifas. |  
+   | 2 - O Sistema exibe todas as Rifas com datas de sorteio para o dia corrente. Listando o nome da ONG dona da Rifa, o nome da Rifa e data de criação da Rifa.
+3 - O Ator seleciona uma Rifa a ser sorteada. |  
+   | 4 - O Sistema exibe todas as informações da Rifa selecionada e libera a opção de sortear um número de ticket.
+5 - O Ator realiza o sorteio da rifa, clicando no botão “sortear um número de ticket”. |  
+   | 6 - O Sistema seleciona um número de um ticket da Rifa a ser sorteada e exibe-o ao Ator.
+7 - O Ator ratifica o resultado do sorteio clicando no botão “Registrar Resultado do Sorteio”. |  
+   | 8 - O Sistema registra o resultado do sorteio.
+   | 9 - O Sistema notifica o participante dono do ticket vencedor da rifa sobre o resultado do sorteio.
+   | 10 - O Sistema notifica a ONG dona da rifa sobre o resultado do sorteio (com o número do ticket e Participante vencedor) e o CSU é encerrado.
