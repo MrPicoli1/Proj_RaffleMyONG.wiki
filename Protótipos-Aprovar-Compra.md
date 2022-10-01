@@ -3,7 +3,7 @@
 * Leonardo Henrique de Oliveira Matos, TIA: 32139561.
 
 Caso de Uso Prototipado:
-* [ECCU Aprovar Compra](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Solicitar-Compra-da-Rifa)
+* [ECCU Aprovar Compra](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/ECCU-Aprovar-Compra)
 
 ## Prototipação:
 
