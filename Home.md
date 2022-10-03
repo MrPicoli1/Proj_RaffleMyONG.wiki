@@ -8,7 +8,11 @@
  * Realizei múltiplos desenvolvimentos de web sites;
  * Possuo habilidade no uso das ferramentas: CorelDRAW 2018-2020; Adobe Photoshop CS5 e CC 2016-2020; VEGAS Pro 15-18.
 
-### Guilherme Picoli Rodrigues, TIA: 32147317.
+### Guilherme Picoli Rodrigues. 
+* TIA: 32147317.
+* Tenho experiencia em gestao e desenvolvimento de softwear sendo idealizador e criador da empresa de troco digital Pigcoins
+* Possuo experiencias de gestao de Ket account, por nesse tempo na Pigcoins ter gerenciado a relacao entre a empresa e por exemplo a Ipiranga
+
 ### Leonardo Henrique de Oliveira Matos.
  * TIA: 32139561.
  * Atualmente trabalhando na parte de Redes de Computadores e Infraestrutura;
