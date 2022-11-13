@@ -12,4 +12,5 @@ RMO | Equipe da empresa dona do sistema (RaffleMyONG).
 
 ## Diagrama de Classe de Domínio
 
-![Diagrama de Classe de Domínio RMO](https://user-images.githubusercontent.com/39320152/201541574-ffda6782-d0b8-42c6-884c-127c15dcd70d.png)
+![Diagrama de Classe de Domínio](https://user-images.githubusercontent.com/39320152/201541665-8e9d1331-0b13-4a4c-b17e-d6410f6b76ce.png)
+
