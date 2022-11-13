@@ -6,11 +6,15 @@
 
 Classe   | Descrição
 --------- | ------
-ONG | Entidade PJ e que não visa lucro.
-Participante | Entidade PF que tem interesse em adquirir tickets de rifas no sistema.
-RMO | Equipe da empresa dona do sistema (RaffleMyONG).
+ONG | Entidade PJ e que não visa lucro. Possui Nome, CNPJ, Telefone, Endereço, E-mail e Documentos como atributos.
+Participante | Entidade PF que tem interesse em adquirir tickets de rifas no sistema. Possui Nome, CPF, Endereço, Data de nascimento e Sexo como atributos.
+Rifa | Sorteio de uma campanha de arrecadação que oferece um brinde para ser sorteado. Possui Nome da Rifa, Data de Sorteio, Data de Criação, Total de Tickets e Estado Junto a Loteria Federal (registrado ou não) como atributos.
+Ticket | Bilhete numerado que compõe a Rifa e pode ser sorteado. Possui Número do Ticket como atributo.
+Prêmio | O brinde a ser sorteado. Possui Descrição do prêmio como atributo.
+Sorteio | Realização do sorteio do número do ticket. Possui Número do Ticket Sorteado, Estado (sorteado ou cancelado) e Método de Entrega como atributos.
+Pedido | Pedido de compra de _n_ tickets de uma Rifa realizado por um Participante. Possui Preço como atributo.
 
 ## Diagrama de Classe de Domínio
 
-![Diagrama de Classe de Domínio](https://user-images.githubusercontent.com/39320152/201541665-8e9d1331-0b13-4a4c-b17e-d6410f6b76ce.png)
+![Diagrama de Classe de Domínio](https://user-images.githubusercontent.com/39320152/201542269-9039dddf-e75e-4b28-891d-221cc9ef733e.png)
 
