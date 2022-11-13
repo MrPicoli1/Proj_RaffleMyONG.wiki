@@ -11,3 +11,7 @@
 [N1 - Especificações de Cenário de Caso de Uso](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1-Especifica%C3%A7%C3%B5es-de-Cen%C3%A1rio-de-Caso-de-Uso)
 
 [N1 - Protótipos de Telas do Sistema](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N1-Prot%C3%B3tipos-de-Telas-do-Sistema)
+
+### N2
+
+[N2 - Diagrama de Classe de Domínio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N2---Diagrama-de-Classe-de-Dom%C3%ADnio)
