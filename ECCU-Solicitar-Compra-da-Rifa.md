@@ -25,7 +25,7 @@ Ações do Ator | Ações do Sistema
   | 6- O sistema apresenta o resumo da compra.
   | 7- O sistema apresenta as formas de pagamento.
 8- O ator seleciona a forma de pagamento desejada. |  
-9- O ator finaliza a compra clicando em “Finalizar Compra”. |  
+9- O ator finaliza a compra. |  
   | 10- O sistema recebe o pedido de compra e o envia para análise.
 11- O ator recebe a notificação de análise do pedido de compra e CU encerrado. |  
 
