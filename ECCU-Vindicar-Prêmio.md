@@ -27,11 +27,11 @@ Ações do Ator | Ações do Sistema
 1 - O Ator entra na área de vindicar prêmios |  
   | 2 - O Sistema exibe todos os prêmios pendentes de vindicação, dentro da data limite. Listando o número do ticket, o nome da Rifa, o nome da ONG dona da Rifa, o Prêmio, a data do sorteio e a data limite de vindicação.
 3 - O Ator seleciona um prêmio a ser vindicado. |  
-  | 4 - O Sistema exibe uma caixa com as opções “Vindicar” ou “Não Vindicar” 
-5 - O Ator vindica o prêmio clicando no botão de “Vindicar”. |  
+  | 4 - O Sistema exibe as opções “Vindicar” ou “Não Vindicar” 
+5 - O Ator vindica o prêmio escolhendo a opção de “Vindicar”. |  
   | 6 - O Sistema registra a escolha do Ator.
   | 7 - O Sistema libera o campo de escolha de método de entrega
-8 - O Ator seleciona a opção do método de entrega e preenche o formulário de informações para a entrega (nome, sexo, data nascimento, endereço residencial, CPF). |  
+8 - O Ator seleciona a opção do método de entrega e preenche um formulário de informações para a entrega (nome, sexo, data nascimento, endereço residencial, CPF). |  
   | 9 - O Sistema registra a opção selecionada pelo Ator.
   | 10 - O Sistema notifica a ONG sobre o método de entrega escolhido pelo Ator com o formulário de informações para a entrega e o CSU é encerrado.
 
@@ -39,5 +39,5 @@ Ações do Ator | Ações do Sistema
 
 Ações do Ator | Ações do Sistema
 -- | --
-1 - O Ator não vindica o prêmio clicando no botão de “Não Vindicar”. |  
+1 - O Ator não vindica o prêmio escolhendo a opção de “Não Vindicar”. |  
   | 2 - O Sistema registra a escolha do Ator e o CSU é encerrado.
