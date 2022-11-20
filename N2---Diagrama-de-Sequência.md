@@ -16,7 +16,7 @@ _OBS.: Todos os Diagramas de Sequência criados encontram-se nessa página, segu
 
 ### Caio Sampaio Oliveira, TIA: 32195621.
 
-* Diagrama de Sequência para a Realizar Sorteio
+* Diagrama de Sequência para a Realização do Sorteio
 
 ![Diagrama de Sequencia](https://user-images.githubusercontent.com/39320152/202918976-dc6c3de3-b28b-49dc-af24-6e94cc349d14.png)
 
