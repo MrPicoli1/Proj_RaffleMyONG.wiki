@@ -4,8 +4,9 @@
 
 ### Guilherme Picoli
 
-* ECCU Solicitar Registro
+* Diagrama de Sequencia Criação da Rifa
 
+![Blank diagram](https://user-images.githubusercontent.com/83010918/202910442-7db2da77-03ed-4a74-9623-033c74ae8b94.png)
 
 ### Leonardo Matos
 
