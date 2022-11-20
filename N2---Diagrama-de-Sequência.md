@@ -8,7 +8,7 @@ _OBS.: Todos os Diagramas de Sequência criados encontram-se nessa página, segu
 
 * Diagrama de Sequência para a Criação da Rifa
 
-![Blank diagram (1)](https://user-images.githubusercontent.com/83010918/202910524-e098777b-0a8c-446a-b44a-fd276d0fe693.png)
+![Blank diagram](https://user-images.githubusercontent.com/39320152/202919428-3cbd0fe0-d6b0-46a0-ac9e-7de3084c76bb.png)
 
 ### Leonardo Henrique de Oliveira Matos, TIA: 32139561.
 
