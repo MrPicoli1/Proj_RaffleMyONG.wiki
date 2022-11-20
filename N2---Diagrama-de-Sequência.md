@@ -12,7 +12,9 @@ _OBS.: Todos os Diagramas de Sequência criados encontram-se nessa página, segu
 
 ### Leonardo Henrique de Oliveira Matos, TIA: 32139561.
 
-* ECCU Solicitar Compra da Rifa
+* Diagrama de Sequência para Compra de Rifa
+
+![Diagrama sequencia](https://user-images.githubusercontent.com/84693356/202921144-ab8d66c5-8360-4908-a422-6db8dfebb472.png)
 
 ### Caio Sampaio Oliveira, TIA: 32195621.
 
