@@ -27,4 +27,4 @@ Ações do Ator | Ações do Sistema
 7 - O Ator ratifica o resultado do sorteio solicitando o registro do resultado do sorteio. |  
    | 8 - O Sistema registra o resultado do sorteio.
    | 9 - O Sistema notifica o participante dono do ticket vencedor da rifa sobre o resultado do sorteio.
-   | 10 - O Sistema notifica a ONG dona da rifa sobre o resultado do sorteio (com o número do ticket e Participante vencedor) e o CSU é encerrado.
+   | 10 - O Sistema notifica a ONG dona da rifa sobre o resultado do sorteio (com o número do ticket) e o CSU é encerrado.
