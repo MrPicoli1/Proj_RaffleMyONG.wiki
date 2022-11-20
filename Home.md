@@ -37,6 +37,7 @@ O projeto RaffleMyONG busca conectar ONGs que promovem a venda de rifas, para an
 ### N2
 
 * [N2 - Diagrama de Classe de Domínio](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N2---Diagrama-de-Classe-de-Dom%C3%ADnio)
+* [N2 - Diagrama de Sequência](https://github.com/MrPicoli1/Proj_RaffleMyONG/wiki/N2---Diagrama-de-Sequ%C3%AAncia)
 
 ## Nosso Logo
 
