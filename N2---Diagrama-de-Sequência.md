@@ -23,4 +23,4 @@ _OBS.: Todos os Diagramas de Sequência criados encontram-se nessa página, segu
 
 * Diagrama de Sequência para a Realização do Sorteio
 
-![Diagrama de Sequencia](https://user-images.githubusercontent.com/39320152/203694045-358afb10-f137-4663-bec2-f32e975f7975.png)
+![Diagrama de Sequencia](https://user-images.githubusercontent.com/39320152/203695823-fd3d5c9b-5a3d-411a-b91b-882cfc62a2cb.png)
