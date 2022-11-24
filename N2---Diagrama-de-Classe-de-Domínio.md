@@ -16,4 +16,4 @@ Pedido | Pedido de compra de _n_ tickets de uma Rifa realizado por um Participan
 
 ## Diagrama de Classe de Domínio
 
-![Diagrama de Classe de Domínio](https://user-images.githubusercontent.com/39320152/203695434-5dc30383-fab3-4ce6-b8c7-a1478462b249.png)
+![Diagrama de Classe de Domínio](https://user-images.githubusercontent.com/39320152/203695642-44369aa3-ee85-44df-9765-bdcbd4cbde8a.png)
