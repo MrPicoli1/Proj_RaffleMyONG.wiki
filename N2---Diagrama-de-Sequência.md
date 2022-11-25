@@ -17,7 +17,7 @@ _OBS.: Todos os Diagramas de Sequência criados encontram-se nessa página, segu
 
 * Diagrama de Sequência para Compra de Rifa
 
-![Diagrama sequencia](https://user-images.githubusercontent.com/84693356/202921144-ab8d66c5-8360-4908-a422-6db8dfebb472.png)
+![Diagrama_Sequencia_V2](https://user-images.githubusercontent.com/84693356/203878181-b196ecff-3832-45fc-8c98-7ec7ebcfa5b1.png)
 
 ## Caio Sampaio Oliveira, TIA: 32195621.
 
