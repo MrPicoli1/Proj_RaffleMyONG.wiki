@@ -18,8 +18,8 @@ Pós-condições | Aprovação da Compra.
 Ações do Ator | Ações do Sistema
 -- | --
 1- O ator entra na área de Compra de Rifa. |  
-  | 2- O sistema exibe todas as opções de Rifas e quantidade de tickets disponíveis para compra.
-3- O ator seleciona a Rifa e a quantidade de tickets desejados. |  
+  | 2- O sistema exibe todas as opções de Rifas e números de tickets disponíveis para compra.
+3- O ator seleciona a Rifa e o número de tickets. |  
 4- O ator seleciona o número(s) de sorteio do ticket. |  
   | 5- O sistema recebe as Rifas selecionadas,   quantidade de tickets e os números escolhidos.
   | 6- O sistema apresenta o resumo da compra.
