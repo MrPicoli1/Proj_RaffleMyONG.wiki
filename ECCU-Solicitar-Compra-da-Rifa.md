@@ -21,7 +21,7 @@ Ações do Ator | Ações do Sistema
   | 2- O sistema exibe todas as opções de Rifas e números de tickets disponíveis para compra.
 3- O ator seleciona a Rifa. |  
 4- O ator seleciona o número de sorteio do ticket. |  
-  | 5- O sistema recebe a Rifa selecionada e o números de ticket escolhidos.
+  | 5- O sistema recebe a Rifa selecionada e o números de ticket escolhido.
   | 6- O sistema apresenta o resumo da compra.
   | 7- O sistema apresenta as formas de pagamento.
 8- O ator seleciona a forma de pagamento desejada. |  
